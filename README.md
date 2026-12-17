@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fuse AI is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://fuseai.com/
+Fuse AI provides a sales superintelligence platform that helps modern revenue teams find the right prospects, automate outbound outreach, uncover buyer signals, and close more deals. Leveraging AI-driven insights, the service streamlines lead generation, engagement, and pipeline management for fast‑growing companies.
+
+**Areas:** Company · AI · Sales · Revenue · Automation
+
+## Fuse AI on APIs.io
+
+Everything profiled for Fuse AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fuse-ai/](https://apis.io/providers/fuse-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (26)
+
+- [Fuse AI API](https://apis.io/apis/fuse-ai/fuse-ai-api/) — Fuse AI provides AI Twin and related services; no public machine‑readable API discovered.
+- [Fuse AI Account API](https://apis.io/apis/fuse-ai/fuse-ai-account-api/) — The Account API from Fuse AI, for account.
+- [Fuse AI Agents API](https://apis.io/apis/fuse-ai/fuse-ai-agents-api/) — The Agents API from Fuse AI, for agents.
+- [Fuse AI Analytics API](https://apis.io/apis/fuse-ai/fuse-ai-analytics-api/) — The Analytics API from Fuse AI, for analytics.
+- [Fuse AI Campaign steps API](https://apis.io/apis/fuse-ai/fuse-ai-campaign-steps-api/) — The Campaign steps API from Fuse AI, for campaign steps.
+- [Fuse AI Campaign templates API](https://apis.io/apis/fuse-ai/fuse-ai-campaign-templates-api/) — The Campaign templates API from Fuse AI, for campaign templates.
+- [Fuse AI Campaigns API](https://apis.io/apis/fuse-ai/fuse-ai-campaigns-api/) — The Campaigns API from Fuse AI, for campaigns.
+- [Fuse AI Company search API](https://apis.io/apis/fuse-ai/fuse-ai-company-search-api/) — The Company search API from Fuse AI, for company search.
+- [Fuse AI Contacts API](https://apis.io/apis/fuse-ai/fuse-ai-contacts-api/) — The Contacts API from Fuse AI, for contacts.
+- [Fuse AI Conversations API](https://apis.io/apis/fuse-ai/fuse-ai-conversations-api/) — The Conversations API from Fuse AI, for conversations.
+- [Fuse AI Custom columns API](https://apis.io/apis/fuse-ai/fuse-ai-custom-columns-api/) — The Custom columns API from Fuse AI, for custom columns.
+- [Fuse AI Data API](https://apis.io/apis/fuse-ai/fuse-ai-data-api/) — The Data API from Fuse AI, for data.
+- [Fuse AI Exclusions API](https://apis.io/apis/fuse-ai/fuse-ai-exclusions-api/) — The Exclusions API from Fuse AI, for exclusions.
+- [Fuse AI Exports API](https://apis.io/apis/fuse-ai/fuse-ai-exports-api/) — The Exports API from Fuse AI, for exports.
+- [Fuse AI Folders API](https://apis.io/apis/fuse-ai/fuse-ai-folders-api/) — The Folders API from Fuse AI, for folders.
+- [Fuse AI Knowledge hubs API](https://apis.io/apis/fuse-ai/fuse-ai-knowledge-hubs-api/) — The Knowledge hubs API from Fuse AI, for knowledge hubs.
+- [Fuse AI Lists API](https://apis.io/apis/fuse-ai/fuse-ai-lists-api/) — The Lists API from Fuse AI, for lists.
+- [Fuse AI Prospect search API](https://apis.io/apis/fuse-ai/fuse-ai-prospect-search-api/) — The Prospect search API from Fuse AI, for prospect search.
+- [Fuse AI Research API](https://apis.io/apis/fuse-ai/fuse-ai-research-api/) — The Research API from Fuse AI, for research.
+- [Fuse AI Saved searches API](https://apis.io/apis/fuse-ai/fuse-ai-saved-searches-api/) — The Saved searches API from Fuse AI, for saved searches.
+- [Fuse AI Scheduled sends API](https://apis.io/apis/fuse-ai/fuse-ai-scheduled-sends-api/) — The Scheduled sends API from Fuse AI, for scheduled sends.
+- [Fuse AI Sending accounts API](https://apis.io/apis/fuse-ai/fuse-ai-sending-accounts-api/) — The Sending accounts API from Fuse AI, for sending accounts.
+- [Fuse AI Smart columns API](https://apis.io/apis/fuse-ai/fuse-ai-smart-columns-api/) — The Smart columns API from Fuse AI, for smart columns.
+- [Fuse AI Tracking domains API](https://apis.io/apis/fuse-ai/fuse-ai-tracking-domains-api/) — The Tracking domains API from Fuse AI, for tracking domains.
+- [Fuse AI Website intent API](https://apis.io/apis/fuse-ai/fuse-ai-website-intent-api/) — The Website intent API from Fuse AI, for website intent.
+- [Fuse AI Linked In API](https://apis.io/apis/fuse-ai/fuse-ai-linked-in-api/) — The Linked In API from Fuse AI, for linked in.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fuse AI Agentic Access](https://apis.io/agentic-access/fuse-ai/fuse-ai-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fuse Ai Context](https://apis.io/jsonld/fuse-ai/fuse-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fuse AI API Rules](https://apis.io/rules/fuse-ai/fuse-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Fuse AI Authentication](https://apis.io/security/fuse-ai/fuse-ai-authentication/)
+- [Fuse AI Domain Security](https://apis.io/security/fuse-ai/fuse-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Fuse AI Plans Pricing](https://apis.io/plans/fuse-ai/fuse-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://fuseai.com/)
+- [Documentation](https://docs.fuseai.com/)
+- [Getting started](https://docs.fuseai.com/quickstart)
+- [API reference](https://docs.fuseai.com/api-reference/lists/list-the-token-owners-prospect-lists)
+- [Pricing](https://fuseai.com/pricing)
+- [Sign up](https://app.fuseai.com/signup)
+- [Support](https://fuseai.com/help)
+- [Changelog](https://docs.fuseai.com/changelog)
+- [Blog](https://fuseai.com/blog)
+- [Terms of service](https://fuseai.com/legal/terms-of-service)
+- [Privacy policy](https://fuseai.com/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 55.8** — strong · rubric 0.38.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 58.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 68.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fuse-ai/](https://apis.io/providers/fuse-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fuse AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fuse-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
